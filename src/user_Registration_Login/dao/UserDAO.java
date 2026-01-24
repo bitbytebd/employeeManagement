@@ -3,12 +3,12 @@
  * To change this template file, choose Tools | Templates
  * and open the template in the editor.
  */
-package employeemanagement.controller;
+package user_Registration_Login.dao;
 
 /**
  *
  * @author Tultuli
  */
-public class EmployeeController {
+public class UserDAO {
     
 }

@@ -3,13 +3,13 @@
  * To change this template file, choose Tools | Templates
  * and open the template in the editor.
  */
-package employeemanagement.model;
+package user_Registration_Login.model;
 
 /**
  *
  * @author Tultuli
  */
-public class Employee {
+public class User {
    private int ID;
    private String LastName;
    private String FirstName;
@@ -17,11 +17,11 @@ public class Employee {
    private String Department;
    private double salary;
    
-   public Employee(){
+   public User(){
    
      }
 
-    public Employee(int ID, String LastName, String FirstName, String Designation, String Department, double salary) {
+    public User(int ID, String LastName, String FirstName, String Designation, String Department, double salary) {
         this.ID = ID;
         this.LastName = LastName;
         this.FirstName = FirstName;

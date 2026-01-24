@@ -3,12 +3,12 @@
  * To change this template file, choose Tools | Templates
  * and open the template in the editor.
  */
-package employeemanagement.service;
+package util.connection;
 
 /**
  *
  * @author Tultuli
  */
-public class EmployeeService {
+public class DBConnection {
     
 }
